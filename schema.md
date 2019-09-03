@@ -1,5 +1,5 @@
-##`Users`
-****column name | ****data type | ****details
+## `Users`
+column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
 `username` | string | not null, indexed, unique
