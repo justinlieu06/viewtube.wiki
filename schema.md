@@ -12,6 +12,17 @@ column name | data type | details
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
+## `channels`
+column name | data type | details
+--- | --- | ---
+`id` | integer | not null, primary key
+`author_id` | integer | not null, foreign key, indexed
+`channel_name` | string | not null, foreign key, indexed
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+* `author_id` references `users`
+* index on `author_id`
+
 ## `videos`
 column name | data type | details
 --- | --- | ---
@@ -24,19 +35,6 @@ column name | data type | details
 * `author_id` references `users`
 * index on `author_id`
 * index on `title`
-
-## `views`
-column name | data type | details
---- | --- | ---
-`id` | integer | not null, primary key
-`author_id` | integer | not null, foreign key, indexed
-`video_id` | integer | not null, foreign key, indexed
-`created_at` | datetime | not null
-`updated_at` | datetime | not null
-* `author_id` references `users`
-* `video_id` references `video`
-* index on `author_id`
-* index on `video_id`
 
 ## `comments`
 column name | data type | details
