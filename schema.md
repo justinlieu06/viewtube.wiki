@@ -17,7 +17,7 @@ column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
 `author_id` | integer | not null, foreign key, indexed
-`channel_name` | string | not null, foreign key, indexed
+`name` | string | not null, foreign key, indexed
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * `author_id` references `users`
@@ -28,12 +28,15 @@ column name | data type | details
 --- | --- | ---
 `id` | integer | not null, primary key
 `author_id` | integer | not null, foreign key, indexed
+`channel_id` | integer | not null, foreign key, indexed
 `title` | string | not null, indexed
 `description` | string | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * `author_id` references `users`
+* `channel_id` references `channels`
 * index on `author_id`
+* index on `channel_id`
 * index on `title`
 
 ## `comments`
