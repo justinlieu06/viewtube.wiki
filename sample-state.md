@@ -18,46 +18,46 @@
         id: 2,
         title: "generic cat video",
         description: "Here is my cute cate. Don't get confused. He is the goat, but he ain't a goat.",
-        author_id: 2,
+        authorId: 2,
       },
       16: {
         id: 16,
         title: "My mom says I need to make friends"
         description: "but I'm a rebel my guy lmao",
-        author_id: 3,
+        authorId: 3,
       }
     },
     comments: {
       7: {
         id: 7,
         body: "this literally cured my low self esteem. Thanks TheAlphaiestOfMales834!",
-        author_id: 1,
-        video_id: 19,
+        authorId: 1,
+        videoId: 19,
       },
       9: {
         id: 9,
         body: "wow so relatable!",
-        author_id: 3,
-        video_id: 78,
+        authorId: 3,
+        videoId: 78,
       },
     },
     likes: {
       4: {
-    	  id: 4,
-    	  author_id: 2,
-    	  video_id: 1,
+    	id: 4,
+    	authorId: 2,
+    	videoId: 1,
       },
       6: {
         id: 6,
-        user_id: 7,
-        video_id: 8,
+        userId: 7,
+        videoId: 8,
       },
     },
     dislikes: {
       1: {
-    	  id: 1,
-    	  user_id: 2,
-        video_id: 3,
+    	id: 1,
+    	userId: 2,
+        videoId: 3,
       },
       4: {
         id: 4,
