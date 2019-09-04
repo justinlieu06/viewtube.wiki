@@ -59,7 +59,6 @@ column name | data type | details
 `id` | integer | not null, primary key
 `author_id` | integer | not null, foreign key, indexed
 `video_id` | integer | not null, foreign key, indexed
-`body` | string | not null
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 * `author_id` references `users`
