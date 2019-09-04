@@ -13,18 +13,6 @@
         email: "onecoolboi@gmail.com",
       },
     },
-    channels: {
-      2: {
-        id: 2,
-        author_id: 2,
-        name: "viewvlogs",
-      },
-      5: {
-        id: 5,
-        author_id: 2,
-        name: "shoechannel",
-      },
-    },
     videos: {
       2: {
         id: 2,
@@ -82,7 +70,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username or password"],
+    login: ["Invalid username/password"],
     videos: ["This video is not available."]
   },
   session: { id: 6 }
