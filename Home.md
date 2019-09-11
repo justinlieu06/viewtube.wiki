@@ -1,4 +1,4 @@
-Welcome to the viewtube wiki!
+Welcome to the viewtube wiki! [Live version here!](https://viewtube-fsp.herokuapp.com/#/)
 * [backend routes](https://github.com/JustinLieu06/viewtube/wiki/backend-routes)
 * [frontend routes](https://github.com/JustinLieu06/viewtube/wiki/frontend-routes)
 * [mvp list](https://github.com/JustinLieu06/viewtube/wiki/mvp-list)
